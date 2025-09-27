@@ -5776,6 +5776,8 @@ img {
 /*============= BLOG CSS AREA ENDS ===============*/
 /*============= FOOTER CSS AREA ===============*/
  .footer1-section-area {
+
+  margin-top: 50px !important;
   position: relative;
   z-index: 1;
   background: var(--ztc-text-text-3);
@@ -8765,7 +8767,7 @@ img {
 }
 
 .slider-section-area .slider-images .img1 img {
-  height: 200px;
+  height: 100px;
   -o-object-fit: contain;
   object-fit: contain;
 }
@@ -12459,7 +12461,7 @@ img {
 .product-container {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  /* 4 cards per row */
+ 
   gap: 25px;
   justify-items: center;
 }
